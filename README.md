@@ -25,7 +25,7 @@ A production-ready, mobile-first web application for extracting metadata and dow
 
 1. Open the [Koyeb Deploy Console](https://app.koyeb.com/apps/new?type=git) or click below:
 
-   [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?name=velofetch-media-downloader&type=git&repository=github.com/NaivedyaSahay/Navi-ANYDOWNLOADER&branch=main&builder=dockerfile&ports=8000;http;/&instance_type=nano)
+   [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?name=velofetch-media-downloader&type=git&repository=github.com/NaivedyaSahay/Navi-ANYDOWNLOADER&branch=main&builder=dockerfile&ports=8000;http;/)
 
 2. Ensure **Builder** is set to **Dockerfile**, **Port** is `8000`, and **Health check path** is `/api/health`.
 3. Deploy — Koyeb will build the multi-stage image and serve both the UI and API from one URL.
