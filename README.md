@@ -1,5 +1,7 @@
 # VeloFetch — Universal Public Media Downloader
 
+**Live App:** https://velofetch-media-downloader.onrender.com
+
 A production-ready, mobile-first web application for extracting metadata and downloading publicly accessible video and audio links using **FastAPI**, **`yt-dlp`**, **`ffmpeg`**, **React**, **Tailwind CSS**, and **Framer Motion**, packaged as a single deployable Docker container.
 
 > **Public Links Only:** No user logins, cookies, or DRM circumvention are implemented. Private, login-walled, age-restricted, or DRM-protected links return a clean error banner.
