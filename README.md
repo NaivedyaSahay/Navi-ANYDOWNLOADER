@@ -23,23 +23,21 @@ A production-ready, mobile-first web application for extracting metadata and dow
 
 ### Deploy to Koyeb
 
-1. Push this repository to GitHub.
-2. Open the [Koyeb Deploy Console](https://app.koyeb.com/apps/new?type=git) (or click below once you fork/push your repo):
+1. Open the [Koyeb Deploy Console](https://app.koyeb.com/apps/new?type=git) or click below:
 
-   [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?name=velofetch-media-downloader&type=git&builder=dockerfile&ports=8000;http;/&instance_type=nano)
+   [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?name=velofetch-media-downloader&type=git&repository=github.com/NaivedyaSahay/Navi-ANYDOWNLOADER&branch=main&builder=dockerfile&ports=8000;http;/&instance_type=nano)
 
-3. Ensure **Builder** is set to **Dockerfile**, **Port** is `8000`, and **Health check path** is `/api/health`.
-4. Deploy — Koyeb will build the multi-stage image and serve both the UI and API from one URL.
+2. Ensure **Builder** is set to **Dockerfile**, **Port** is `8000`, and **Health check path** is `/api/health`.
+3. Deploy — Koyeb will build the multi-stage image and serve both the UI and API from one URL.
 
 ### Deploy to Render
 
-1. Push this repository to GitHub.
-2. Open the [Render Dashboard](https://dashboard.render.com/select-repo?type=web) (or use the button below with your repo URL):
+1. Open the [Render Dashboard](https://dashboard.render.com/select-repo?type=web) or click below:
 
-   [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
+   [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/NaivedyaSahay/Navi-ANYDOWNLOADER)
 
-3. Select **Web Service** -> choose your repository -> set **Language / Runtime** to **Docker**.
-4. Set **Health Check Path** to `/api/health`. Render automatically injects `PORT`, which the container `CMD` honors (`${PORT:-8000}`).
+2. Select **Web Service** -> choose `NaivedyaSahay/Navi-ANYDOWNLOADER` -> set **Language / Runtime** to **Docker**.
+3. Set **Health Check Path** to `/api/health`. Render automatically injects `PORT`, which the container `CMD` honors (`${PORT:-8000}`).
 
 ---
 
